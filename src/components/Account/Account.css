@@ -1,0 +1,108 @@
+.account {
+    margin-left: 37%;
+}
+.account h3{
+    font-size: 30px;
+}
+.account-box {
+    height: 450px;
+    width: 350px;
+    background-color: rgb(227, 223, 223);
+    border-radius: 5px;
+    padding: 0px;
+}
+.account-box p{
+    color: rgb(14, 13, 13);
+     margin-left: 7%;
+     font-size: 15px ;
+}
+.account-box hr {
+    border: none;
+    border-top: 2px dotted #333;
+}
+.profile{
+    display: flex;
+    gap: -10px;
+}
+.profile img {
+    margin: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.data{
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+.data h4{
+    margin-top: 40px;
+    font-size: 17px;
+}
+.data p{
+    margin-top: -20px;
+    font-size: 13px;
+}
+
+/* ...media query... */
+
+@media (max-width: 900px) {
+  .account {
+    margin-left: 10%;
+  }
+  .account h3 {
+    font-size: 24px;
+  }
+  .account-box {
+    width: 80vw;
+    height: auto;
+    padding: 20px;
+  }
+  .account-box p {
+    font-size: 14px;
+    margin-left: 0;
+  }
+  .profile img {
+    margin: 20px;
+    width: 50px;
+    height: 50px;
+  }
+  .data h4 {
+    font-size: 15px;
+    margin-top: 30px;
+  }
+  .data p {
+    font-size: 12px;
+    margin-top: -15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .account {
+    margin-left: 0;
+  }
+  .account h3 {
+    font-size: 18px;
+  }
+  .account-box {
+    width: 95vw;
+    padding: 10px;
+    border-radius: 0;
+  }
+  .account-box p {
+    font-size: 12px;
+  }
+  .profile img {
+    margin: 10px;
+    width: 40px;
+    height: 40px;
+  }
+  .data h4 {
+    font-size: 13px;
+    margin-top: 20px;
+  }
+  .data p {
+    font-size: 11px;
+    margin-top: -10px;
+  }
+}

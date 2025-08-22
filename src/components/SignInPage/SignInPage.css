@@ -1,0 +1,76 @@
+.sign-in {
+    margin-left: 37%;
+    height: 560px;
+    width: 350px;
+    background-color: rgb(227, 223, 223);
+    border-radius: 5px;
+    padding: 0px;
+}
+
+.sign-in h2 {
+    padding-top: 30px;
+    font-size: 30px;
+    margin-left: 7%;
+}
+
+.sign-in p {
+    margin-left: 7%;
+    margin-top: -10px;
+    font-size: 18px;
+    color: rgb(73, 71, 71);
+}
+
+.login button {
+    margin: 20px;
+    width: 78%;
+}
+
+/* media query */
+@media (max-width: 900px) {
+    .sign-in {
+        margin-left: 10%;
+        width: 80vw;
+        height: auto;
+        padding: 20px;
+    }
+
+    .sign-in h2 {
+        font-size: 24px;
+        margin-left: 0;
+        padding-top: 20px;
+    }
+
+    .sign-in p {
+        font-size: 16px;
+        margin-left: 0;
+    }
+
+    .login button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .sign-in {
+        /* height: 100vw; */
+        margin-left: 0;
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .sign-in h2 {
+        font-size: 20px;
+        padding-top: 10px;
+    }
+
+    .sign-in p {
+        font-size: 14px;
+    }
+
+    .login button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}

@@ -1,0 +1,683 @@
+.welcome {
+    margin: 100px;
+    margin-left: 37%;
+    height: 400px;
+    width: 350px;
+    background-color: rgb(227, 223, 223);
+    border-radius: 5px;
+}
+
+.heading {
+    font-size: 30px;
+    padding: 3px;
+    padding-top: 10px;
+    margin-left: 48px;
+}
+
+.paragraph {
+    color: grey;
+    font-size: 17px;
+    margin-left: 50px;
+    margin-bottom: 60px;
+    margin-top: -10px;
+    width: 80%;
+    ;
+}
+
+.link button {
+    display: flex;
+    margin-left: 60px;
+    width: 70%;
+    background-color: rgb(50, 50, 133);
+    height: 35px;
+    color: white;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    font-size: 15px;
+    padding: 10px;
+    font-weight: 630;
+    justify-content: center;
+    cursor: pointer;
+
+}
+
+.link {
+    text-decoration: none;
+}
+
+.register button {
+    background: rgb(194, 154, 203);
+    color: black;
+    margin-top: 10px;
+}
+/* media query */
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.9rem;
+    }
+
+    .link button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}

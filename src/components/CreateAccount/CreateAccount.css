@@ -1,0 +1,136 @@
+.create-account {
+    /* margin-top: 0; */
+    margin-left: 37%;
+    height: 560px;
+    width: 350px;
+    background-color: rgb(227, 223, 223);
+    border-radius: 5px;
+    padding: 0px;
+}
+
+.create-account h1 {
+    margin-left: 20px;
+    padding-top: 20px;
+    font-size: 30px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-left: 20px;
+}
+
+.form label {
+    color: purple;
+    font-weight: 548;
+}
+
+.form label span {
+    color: red;
+}
+
+.form input {
+    width: 80%;
+    height: 28px;
+    border: 1px solid gray;
+    border-radius: 3px;
+    outline: none;
+    color: black;
+    background: transparent
+}
+
+.form input::placeholder {
+    color: black;
+    font-size: 12px;
+    font-weight: 540;
+    padding-right: 15px;
+}
+
+.create-account p {
+    margin-left: 20px;
+}
+
+.check-box {
+    display: flex;
+    gap: 40px;
+}
+
+.check {
+    background: purple;
+    margin-left: 20px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+}
+
+.check span {
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+.none {
+    background: transparent;
+    border: 1px solid gray;
+}
+
+.create button {
+    margin-left: 14px;
+    width: 90%;
+    background-color: rgb(50, 50, 133);
+    height: 35px;
+    color: white;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    font-size: 15px;
+    padding: 10px;
+    font-weight: 630;
+    justify-content: center;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+/* ...media query... */
+
+@media (max-width: 900px) {
+    .create-account {
+        width: 80vw;
+        margin: 5vw auto;
+        padding: 20px;
+    }
+
+    .create-account h2 {
+        font-size: 2rem;
+    }
+
+    .create-account p {
+        font-size: 1rem;
+    }
+
+    .create-account button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .create-account {
+        width: 95vw;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    .create-account h2 {
+        font-size: 1.5rem;
+    }
+
+    .create-account p {
+        font-size: 0.9rem;
+    }
+
+    .create-account button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
